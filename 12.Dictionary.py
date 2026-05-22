@@ -59,5 +59,57 @@ set
 
 # Adding a element in dictionary
 
+
+student={
+    "name":"sundram kumar",
+    "course":"btech",
+    "id":"b524066",
+    "age":19
+}
+
+print(student)
+
 student["city"]="Motihari" # key "city" is not present in the student . so an element will be added with key "city" and value "Motihari"
 print(student)
+
+#Updating Elements
+student["age"] = 30 # key "age" is present in student . so corresponding value will be updated
+
+print(student)
+
+# Deleting an element ---> use pop() method to delete an element . pop method returns the corresponding value.
+
+x = student.pop("name")  # element corresponding to key "name" will be deleted
+
+print(x)
+print(student)
+
+# keys() ---> this method returns all the keys of dictionary
+
+
+student={
+    "name":"sundram kumar",
+    "course":"btech",
+    "id":"b524066",
+    "age":19
+}
+
+x=student.keys()
+print(x)
+
+# values() ---> this method returns all the values of dictionary
+
+
+student={
+    "name":"sundram kumar",
+    "course":"btech",
+    "id":"b524066",
+    "age":19
+}
+
+x=student.values()
+print(x)
+
+# clear() ---> deletes all elements of dictionary
+
+
